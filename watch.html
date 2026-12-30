@@ -122,8 +122,6 @@
       min-width: 0;
     }
 
-    /* PLAYER */
-
     .player-frame,
     .player-box {
       position: relative;
@@ -184,8 +182,6 @@
       }
     }
 
-    /* TOMBOL PLAY */
-
     .center-play-button {
       position: absolute;
       top: 50%;
@@ -232,14 +228,11 @@
       display: none;
     }
 
-    /* INFORMASI VIDEO */
-
     .watch-details {
       padding: 22px 0 0;
       text-align: left;
     }
 
-    /* Ukuran judul dibuat lebih kecil dan proporsional */
     #videoTitle {
       width: 100%;
       margin: 0;
@@ -257,7 +250,6 @@
       font-size: 14px;
     }
 
-    /* Jumlah views utama disembunyikan */
     #videoViews {
       display: none !important;
       margin: 0;
@@ -338,8 +330,6 @@
       text-align: center;
     }
 
-    /* MORE VIDEOS */
-
     .related-section,
     .sidebar-section {
       margin-top: 30px;
@@ -364,7 +354,6 @@
       gap: 20px 16px;
     }
 
-    /* Hanya menampilkan 12 video pertama */
     #relatedVideos > .related-card:nth-child(n + 13) {
       display: none !important;
     }
@@ -520,7 +509,6 @@
         margin-left: 5px;
       }
 
-      /* Ukuran judul khusus layar HP */
       #videoTitle {
         font-size: 20px;
         line-height: 1.35;
@@ -564,7 +552,6 @@
     }
   </style>
 
-  <!-- Iklan BuddieFun -->
   <script>
     (function(s) {
       s.dataset.zone = "11945257";
@@ -676,7 +663,6 @@
         </section>
       </section>
 
-      <!-- Disembunyikan, tetapi tetap digunakan oleh watch.js -->
       <aside
         class="sidebar-section"
         aria-labelledby="moreHeading"
@@ -732,12 +718,10 @@
     </a>
   </template>
 
-  <!-- Mesin BuddieFun -->
   <script src="assets/js/encoder.js"></script>
   <script src="assets/js/loader.min.js"></script>
   <script src="assets/js/watch.js"></script>
 
-  <!-- Judul tab dan metadata video -->
   <script>
     (async () => {
       const fallbackTitle = "Blackvids";
@@ -810,7 +794,6 @@
     })();
   </script>
 
-  <!-- Kontrol play dan loading -->
   <script>
     (() => {
       const player = document.getElementById("videoPlayer");
@@ -910,7 +893,6 @@
       new Date().getFullYear();
   </script>
 
-  <!-- Histats BuddieFun -->
   <script type="text/javascript">
     var _Hasync = _Hasync || [];
 
