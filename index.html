@@ -48,10 +48,6 @@
       border: 0;
     }
 
-    /* ==========================================
-       PANEL KATEGORI MENU HAMBURGER
-       ========================================== */
-
     .site-menu {
       box-sizing: border-box;
       width: min(280px, calc(100% - 32px));
@@ -131,10 +127,6 @@
       color: #ffffff;
       font-weight: 600;
     }
-
-    /* ==========================================
-       KATEGORI DI BAWAH PENCARIAN
-       ========================================== */
 
     #categoryNav {
       display: flex;
@@ -233,10 +225,6 @@
       outline-offset: 3px;
     }
 
-    /* ==========================================
-       LOADING DAN PAGINATION
-       ========================================== */
-
     .loading-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -280,10 +268,6 @@
       font-size: .95rem;
     }
 
-    /* ==========================================
-       KARTU VIDEO
-       ========================================== */
-
     #videoGrid .video-card {
       min-width: 0;
     }
@@ -304,7 +288,6 @@
       max-width: 100%;
     }
 
-    /* Durasi di dalam frame thumbnail */
     #videoGrid .video-card .thumb-box .duration {
       position: absolute;
       right: 8px;
@@ -333,7 +316,6 @@
       display: none;
     }
 
-    /* Area judul di bawah thumbnail */
     #videoGrid .video-card .meta {
       box-sizing: border-box;
       display: block;
@@ -343,7 +325,6 @@
       text-align: center;
     }
 
-    /* Judul kecil, tebal, putih, dan center seperti foto */
     #videoGrid .video-card .title {
       display: block;
       width: 100%;
@@ -361,14 +342,12 @@
       overflow-wrap: anywhere;
     }
 
-    /* Jumlah views disembunyikan */
     #videoGrid .video-card .views {
       display: none !important;
       margin: 0;
       padding: 0;
     }
 
-    /* Pengaman tambahan untuk perangkat kecil */
 .site-shell {
   box-sizing: border-box;
   width: 100%;
@@ -384,10 +363,6 @@ main,
   min-width: 0;
   max-width: 100%;
 }
-
-    /* ==========================================
-       RESPONSIVE
-       ========================================== */
 
     @media (max-width: 640px) {
       #categoryNav {
@@ -450,7 +425,6 @@ main,
 <body>
   <div class="site-shell">
 
-    <!-- HEADER -->
     <header class="topbar">
       <a class="brand" href="index.html" aria-label="Blackvids - Home">
         <span class="brand-mark" id="brandMark" aria-hidden="true">▷</span>
@@ -474,7 +448,6 @@ main,
       </div>
     </header>
 
-    <!-- PANEL KATEGORI -->
     <div class="site-menu" id="siteMenu" hidden>
       <div class="site-menu-heading">Categories</div>
 
@@ -493,7 +466,6 @@ main,
 
     <main>
 
-      <!-- PENCARIAN -->
       <section class="intro-panel">
         <label class="search-wrap">
           <span class="sr-only">Search videos</span>
@@ -505,7 +477,6 @@ main,
         </label>
       </section>
 
-      <!-- KATEGORI -->
       <nav
         class="category-row"
         id="categoryNav"
@@ -517,14 +488,12 @@ main,
           aria-live="polite"></div>
       </nav>
 
-      <!-- IKLAN ATAS -->
       <div class="ad-slot ad-top" id="topAd" hidden>
         <a href="#" target="_blank" rel="sponsored noopener">
           <span>Advertisement</span>
         </a>
       </div>
 
-      <!-- GRID VIDEO -->
       <section
         class="video-grid"
         id="videoGrid"
@@ -535,7 +504,6 @@ main,
         No videos found. Try another search.
       </p>
 
-      <!-- PAGINATION -->
       <nav
         id="videoPagination"
         class="pagination video-pagination"
@@ -557,14 +525,12 @@ main,
           disabled>Next</button>
       </nav>
 
-      <!-- IKLAN BAWAH -->
       <div class="ad-slot ad-bottom" id="bottomAd" hidden>
         <a href="#" target="_blank" rel="sponsored noopener">
           <span>Advertisement</span>
         </a>
       </div>
 
-      <!-- LOADING -->
       <div id="loadingGrid" class="loading-grid">
         <div class="loading-card"></div>
         <div class="loading-card"></div>
@@ -578,7 +544,6 @@ main,
 
     </main>
 
-    <!-- FOOTER -->
     <footer class="footer">
       <span id="footerBrand">Blackvids</span>
       <span>© <span id="year"></span> All rights reserved.</span>
@@ -586,7 +551,6 @@ main,
 
   </div>
 
-  <!-- TEMPLATE VIDEO -->
   <template id="videoTemplate">
     <article class="video-card">
       <a class="video-link">
@@ -599,10 +563,6 @@ main,
         <div class="meta">
           <h3 class="title"></h3>
 
-          <!--
-            Tetap disimpan agar app.js tidak error,
-            tetapi jumlah views tidak terlihat.
-          -->
           <p class="views" hidden></p>
         </div>
 
@@ -610,11 +570,9 @@ main,
     </article>
   </template>
 
-  <!-- MESIN BUDDIEFUN -->
   <script src="assets/js/search.js"></script>
   <script src="assets/js/app.js"></script>
 
-  <!-- ANTARMUKA HEADER -->
   <script>
     (() => {
       const searchInput = document.getElementById("searchInput");
@@ -663,7 +621,6 @@ main,
     })();
   </script>
 
-  <!-- MENU KATEGORI DUA KOLOM -->
   <script>
     (() => {
       const categoryFilters =
@@ -774,7 +731,6 @@ main,
     })();
   </script>
 
-  <!-- PAGINATION: 30 VIDEO PER HALAMAN -->
   <script>
     (() => {
       const PAGE_SIZE = 32;
@@ -933,7 +889,6 @@ main,
     })();
   </script>
 
-  <!-- HISTATS BUDDIEFUN -->
   <script type="text/javascript">
     var _Hasync = _Hasync || [];
 
@@ -968,7 +923,6 @@ main,
     </a>
   </noscript>
 
-  <!-- PENCEGAHAN KLIK KANAN DAN CTRL+U -->
   <script>
     document.addEventListener("contextmenu", event => {
       event.preventDefault();
